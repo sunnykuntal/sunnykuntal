@@ -1,233 +1,143 @@
-\<!--
-&#x20; SUNNY | PREMIUM GITHUB PROFILE
-&#x20; Theme: Midnight / Graphite / Electric Orange
-\-->
+# 👋 Hey, I'm Sunny (SANI)
 
-\<div align="center">
+\<h3 align="center">Full Stack Developer | Backend Developer | Software Testing Enthusiast\</h3>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=220&text=SUNNY&fontSize=75&fontColor=ffffff&fontAlignY=45&color=0:111111,50:292929,100\:E87524&stroke=E87524&strokeWidth=1&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&text=SUNNY\&fontSize=75\&fontColor=ffffff\&fontAlignY=45\&color=0:111111,50:292929,100\:E87524\&stroke=E87524\&strokeWidth=1\&animation=fadeIn)" />
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Laravel+%26+PHP+Developer;Building+Real+World+Web+Applications;Learning+System+Design+%26+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=F97316\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;Laravel+%26+PHP+Developer;Building+Real+World+Web+Applications;Learning+System+Design+%26+New+Technologies)" alt="Typing SVG" />
+\</p>
 
-\<h3>FULL STACK DEVELOPER · SOFTWARE ENGINEER\</h3>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=E87524&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences.;Turning+Ideas+Into+Products.;Backend+%7C+Frontend+%7C+Problem+Solving.;Code+%E2%80%A2+Create+%E2%80%A2+Innovate](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=900\&color=E87524\&center=true\&vCenter=true\&width=600\&lines=Building+Digital+Experiences.;Turning+Ideas+Into+Products.;Backend+%7C+Frontend+%7C+Problem+Solving.;Code+%E2%80%A2+Create+%E2%80%A2+Innovate)." />
-
-\<br/>
-
-\<a href="[https://github.com/SUNNYKUNTAL](https://github.com/SUNNYKUNTAL)">
-\<img src="[https://img.shields.io/badge/GITHUB-SUNNYKUNTAL-181818?style=for-the-badge&logo=github&logoColor=white&labelColor=E87524](https://img.shields.io/badge/GITHUB-SUNNYKUNTAL-181818?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=E87524)"/>
-\</a>
-\<a href="[https://linkedin.com/in/sunny-kuntal](https://linkedin.com/in/sunny-kuntal)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-181818?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=E87524](https://img.shields.io/badge/LINKEDIN-CONNECT-181818?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=E87524)"/>
-\</a>
-\<a href="mailto\:sunnyphauzdar6\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-CONTACT-181818?style=for-the-badge&logo=gmail&logoColor=white&labelColor=E87524](https://img.shields.io/badge/EMAIL-CONTACT-181818?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=E87524)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=SUNNYKUNTAL&style=flat-square&color=E87524&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=SUNNYKUNTAL\&style=flat-square\&color=E87524\&label=PROFILE+VISITORS)"/>
-
-\</div>
+\<p align="center">
+&#x20; \<a href="[https://github.com/SUNNYKUNTAL](https://github.com/SUNNYKUNTAL)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=SUNNYKUNTAL&label=PROFILE+VIEWS&color=F97316&style=for-the-badge](https://komarev.com/ghpvc/?username=SUNNYKUNTAL\&label=PROFILE+VIEWS\&color=F97316\&style=for-the-badge)" alt="Profile Views"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-\<h2 align="center">01 / THE DEVELOPER\</h2>
+## 🚀 About Me
 
-\<table>
-\<tr>
-\<td width="60%" valign="top">
+I'm a passionate **Full Stack Developer and Computer Science graduate** from India, currently pursuing my MCA.
 
-### Hey, I'm Sunny.
+I enjoy building practical web applications, developing backend systems, solving technical problems, and turning ideas into functional products.
 
-I'm a Full Stack Developer and MCA student from India who enjoys building meaningful digital products.
+I have hands-on experience with **PHP, Laravel, JavaScript, MySQL, HTML, CSS, and Tailwind CSS**, along with practical exposure to Software Testing, QA, API Validation, and Agile Development.
 
-My development journey includes working with Laravel-based applications, healthcare management systems, backend development, API validation and software testing.
+Previously, I worked as a **Full Stack Developer Intern at Cordialkare Technology Pvt. Ltd.**, contributing to Hospital Management System (HMS) and ABDM projects.
 
-I believe great software is built through curiosity, consistency and continuous improvement.
+### 💼 Professional Experience
 
-**Currently focused on:**
+**Full Stack Developer Intern — Cordialkare Technology Pvt. Ltd.**
 
-- Advanced Laravel & Backend Engineering
-- React & Modern Frontend Development
-- API Development & System Design
-- Software Testing & Quality Assurance
-- AI-powered applications
-
-\</td>
-\<td width="40%" align="center" valign="middle">
-
-\<img src="[https://skillicons.dev/icons?i=php,laravel,js,react,mysql,html,css,tailwind,git,github&perline=3](https://skillicons.dev/icons?i=php,laravel,js,react,mysql,html,css,tailwind,git,github\&perline=3)" />
-
-\<br/>\<br/>
-
-**INDIA 🇮🇳**
-
-`BUILDING THE FUTURE`
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<h2 align="center">02 / EXPERIENCE\</h2>
-
-### Full Stack Developer Intern
-
-**Cordialkare Technology Pvt. Ltd.**
-
-`Healthcare Technology` · `Laravel Development` · `Software QA`
-
-- Contributed to Hospital Management System and ABDM applications.
-- Worked across 25+ production modules.
+- Worked on Laravel-based HMS and ABDM applications.
+- Contributed to 25+ production modules.
 - Performed manual testing and API validation.
-- Identified and reported 100+ bugs.
-- Contributed to debugging, functionality improvements and application reliability.
+- Identified and reported 100+ software bugs.
+- Worked on debugging, functionality improvements, and application reliability.
 
-\<br/>
+### 🎯 Current Focus
 
-\<div align="center">
+- 🌱 Learning Advanced Laravel, React, APIs & System Design.
+- 💻 Exploring Full Stack Development and Backend Engineering.
+- 🔍 Improving Software Testing and QA skills.
+- 🚀 Building real-world projects and developer tools.
+- 🎯 Goal: Become a skilled Software Engineer at a leading tech company.
 
-\<img src="[https://img.shields.io/badge/25%2B-PRODUCTION_MODULES-E87524?style=for-the-badge&labelColor=171717](https://img.shields.io/badge/25%2B-PRODUCTION_MODULES-E87524?style=for-the-badge\&labelColor=171717)"/>
-\<img src="[https://img.shields.io/badge/100%2B-BUGS_IDENTIFIED-E87524?style=for-the-badge&labelColor=171717](https://img.shields.io/badge/100%2B-BUGS_IDENTIFIED-E87524?style=for-the-badge\&labelColor=171717)"/>
-
-\</div>
+> "Code. Learn. Build. Improve. Repeat."
 
 ---
 
-\<h2 align="center">03 / TECH ARSENAL\</h2>
+## 🛠️ Tech Stack
 
-\<p align="center">\<b>LANGUAGES\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=c,cpp,php,python,js](https://skillicons.dev/icons?i=c,cpp,php,python,js)"/>
+### Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,php,python,js](https://skillicons.dev/icons?i=c,cpp,php,python,js)" />
 \</p>
 
-\<p align="center">\<b>FRONTEND\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react)"/>
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react)" />
 \</p>
 
-\<p align="center">\<b>BACKEND & DATABASE\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=laravel,nodejs,mysql,apache](https://skillicons.dev/icons?i=laravel,nodejs,mysql,apache)"/>
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs](https://skillicons.dev/icons?i=php,laravel,nodejs)" />
 \</p>
 
-\<p align="center">\<b>DEVELOPMENT TOOLS\</b>\</p>
+### Database & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,npm,apache,vscode](https://skillicons.dev/icons?i=mysql,git,github,npm,apache,vscode)" />
+\</p>
+
+### Other Tools & Technologies
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" />
+\</p>
+
+---
+
+## 💻 Featured Projects
+
+| Project                    | Description                                            | Technologies        |
+| -------------------------- | ------------------------------------------------------ | ------------------- |
+| Hospital Management System | Healthcare management application development          | Laravel, PHP, MySQL |
+| ABDM Projects              | Healthcare digital integration and application modules | Laravel, PHP, APIs  |
+| BRAVOS                     | Interactive developer-focused platform                 | Web Technologies    |
+| RailBuddy AI               | AI-powered railway travel companion concept            | React, AI           |
+
+*More projects and source code are available in my repositories.*
+
+---
+
+## 📊 GitHub Analytics
+
 \<p align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,npm,vscode](https://skillicons.dev/icons?i=git,github,npm,vscode)"/>
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SUNNYKUNTAL&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=SUNNYKUNTAL\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=SUNNYKUNTAL&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SUNNYKUNTAL\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 \<p align="center">
-\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square\&logo=apacheairflow\&logoColor=white)"/>
+&#x20; \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNYKUNTAL&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNYKUNTAL\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 ---
 
-\<h2 align="center">04 / SELECTED PROJECTS\</h2>
+## 🏆 GitHub Achievements
 
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
-
-\<h3>01. BRAVOS\</h3>
-
-An interactive platform concept for real-time challenges, competitions and leaderboards.
-
-**Focus:** Interactive Web Development
-
-\</td> \<td width="50%" valign="top">
-
-\<h3>02. RailBuddy AI\</h3>
-
-An AI-powered railway travel companion concept designed to simplify passenger journeys.
-
-**Focus:** AI + React
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-\<h3>03. Hospital Management System\</h3>
-
-Healthcare application development with multiple modules for hospital workflows.
-
-**Focus:** Laravel + MySQL
-
-\</td>
-\<td width="50%" valign="top">
-
-\<h3>04. ABDM Projects\</h3>
-
-Healthcare technology applications and digital integration modules.
-
-**Focus:** PHP + Laravel + APIs
-
-\</td>
-\</tr>
-\</table>
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10](https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10)" />
+\</p>
 
 ---
 
-\<h2 align="center">05 / GITHUB PERFORMANCE\</h2>
+## 📈 Contribution Activity
 
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=SUNNYKUNTAL&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E87524&icon_color=E87524&text_color=FFFFFF&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=SUNNYKUNTAL\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=E87524\&icon_color=E87524\&text_color=FFFFFF\&include_all_commits=true\&count_private=true)" />
-
-\<br/>
-
-\<img width="100%" src="[https://streak-stats.demolab.com?user=SUNNYKUNTAL&theme=dark&hide_border=true&background=0D1117&ring=E87524&fire=E87524&currStreakLabel=E87524](https://streak-stats.demolab.com?user=SUNNYKUNTAL\&theme=dark\&hide_border=true\&background=0D1117\&ring=E87524\&fire=E87524\&currStreakLabel=E87524)" />
-
-\<br/>
-
-\<img width="65%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNYKUNTAL&layout=compact&hide_border=true&bg_color=0D1117&title_color=E87524&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNYKUNTAL\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=E87524\&text_color=FFFFFF)" />
-
-\</div>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=SUNNYKUNTAL&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SUNNYKUNTAL\&theme=tokyo-night\&hide_border=true)" width="100%" />
+\</p>
 
 ---
 
-\<h2 align="center">06 / CONTRIBUTION GRAPH\</h2>
+## 🤝 Connect With Me
 
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=SUNNYKUNTAL&bg_color=0D1117&color=E87524&line=E87524&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SUNNYKUNTAL\&bg_color=0D1117\&color=E87524\&line=E87524\&point=FFFFFF\&area=true\&hide_border=true)"/>
-
-\</div>
-
----
-
-\<h2 align="center">07 / ACHIEVEMENTS\</h2>
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=10](https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL\&theme=onestar\&no-frame=true\&no-bg=true\&column=4\&margin-w=10)"/>
-
-\</div>
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/sunny-kuntal](https://linkedin.com/in/sunny-kuntal)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:sunnyphauzdar6\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/SUNNYKUNTAL](https://github.com/SUNNYKUNTAL)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<h2 align="center">08 / LET'S CONNECT\</h2>
-
-\<div align="center">
-
-**Have an idea? Let's build something amazing.**
-
-\<br/>
-
-\<a href="[https://linkedin.com/in/sunny-kuntal](https://linkedin.com/in/sunny-kuntal)"> \<img src="[https://img.shields.io/badge/LINKEDIN-E87524?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-E87524?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="mailto\:sunnyphauzdar6\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-E87524?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-E87524?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/SUNNYKUNTAL](https://github.com/SUNNYKUNTAL)"> \<img src="[https://img.shields.io/badge/GITHUB-E87524?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-E87524?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-### CODE. CREATE. INNOVATE.
-
-*Always learning. Always building.*
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:E87524,100:111111&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:E87524,100:111111\&height=120\&section=footer)"/>
-
-\</div>
+\<p align="center">   \<b>Thanks for visiting my profile!\</b>   \<br/>   Let's connect, collaborate, and build something amazing.   \<br/>\<br/>   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" /> \</p>
