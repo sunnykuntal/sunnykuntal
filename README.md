@@ -1,27 +1,299 @@
-# 💫 About Me:
-## 👨‍💻 About Me<br><br>Hi, I'm **SANI**, a passionate Full Stack Developer and Computer Science student from India.<br><br>I have hands-on experience in **Laravel, PHP, JavaScript, MySQL, HTML, CSS, and Tailwind CSS**, along with practical exposure to **Software Testing, QA, API Validation, and Agile Development**.<br><br>Currently, I am working as a **Full Stack Developer Intern at Cordialkare Technology Pvt Ltd**, where I contribute to Hospital Management System (HMS) and ABDM projects. My work involves developing Laravel-based applications, testing software modules, identifying bugs, and improving system reliability.<br><br>I enjoy building web applications, solving real-world problems through technology, and continuously learning new tools and frameworks. My goal is to grow into a skilled Software Engineer and contribute to innovative products that make a meaningful impact.<br><br>- 🌱 Learning: Advanced Laravel, APIs, and System Design<br>- 🔭 Working on: HMS & ABDM Projects<br>- 💻 Interested in: Full Stack Development, Backend Engineering, and QA Testing<br>- 🎯 Goal: Software Engineer at a Top Tech Company<br>- ⚡ Fun Fact: I love turning ideas into functional web applications<br><br>"Code, Learn, Improve, Repeat." 🚀
+\<!--
+╔══════════════════════════════════════════════════════╗
+║             SUNNY | CYBER SAMURAI EDITION             ║
+║         Full Stack Developer • India • 2026           ║
+╚══════════════════════════════════════════════════════╝
+\-->
 
+\<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sunny-kuntal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sunnyphauzdar6@gmail.com)
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=260&text=SUNNY&fontSize=90&fontColor=ffffff&fontAlignY=45&stroke=E87524&strokeWidth=2&color=0:050505,35:171717,70:431A0B,100\:E87524&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=260\&text=SUNNY\&fontSize=90\&fontColor=ffffff\&fontAlignY=45\&stroke=E87524\&strokeWidth=2\&color=0:050505,35:171717,70:431A0B,100\:E87524\&animation=fadeIn)" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SUNNYKUNTAL&theme=discord_old_blurple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=SUNNYKUNTAL&theme=discord_old_blurple&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SUNNYKUNTAL&theme=discord_old_blurple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+\<img width="100%" src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2200&pause=700&color=FF812B&center=true&vCenter=true&repeat=true&width=700&height=55&lines=FULL+STACK+DEVELOPER;LARAVEL+%26+PHP+ENGINEER;BUILDING+THE+NEXT+GENERATION+OF+WEB+APPS;CODE.+CREATE.+CONQUER](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=2200\&pause=700\&color=FF812B\&center=true\&vCenter=true\&repeat=true\&width=700\&height=55\&lines=FULL+STACK+DEVELOPER;LARAVEL+%26+PHP+ENGINEER;BUILDING+THE+NEXT+GENERATION+OF+WEB+APPS;CODE.+CREATE.+CONQUER)." />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL&theme=calm_pink&no-frame=false&no-bg=true&margin-w=4)
+\<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+\<img src="[https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-E87524?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-E87524?style=for-the-badge\&labelColor=090909)"/>
+\<img src="[https://img.shields.io/badge/BASED_IN-INDIA-FFFFFF?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/BASED_IN-INDIA-FFFFFF?style=for-the-badge\&labelColor=090909)"/>
+\<img src="[https://img.shields.io/badge/FOCUS-FULL_STACK-E87524?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/FOCUS-FULL_STACK-E87524?style=for-the-badge\&labelColor=090909)"/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=SUNNYKUNTAL&limit=5&theme=dark&combine_all_yearly_contributions=true)
+\<br/>\<br/>
+
+\<a href="[https://github.com/SUNNYKUNTAL](https://github.com/SUNNYKUNTAL)">
+\<img src="[https://img.shields.io/badge/GITHUB-FOLLOW_ME-111111?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-FOLLOW_ME-111111?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://linkedin.com/in/sunny-kuntal](https://linkedin.com/in/sunny-kuntal)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-LET](https://img.shields.io/badge/LINKEDIN-LET)'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+\</a>
+\<a href="mailto\:sunnyphauzdar6\@gmail.com">
+\<img src="[https://img.shields.io/badge/EMAIL-SAY_HELLO-E87524?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-SAY_HELLO-E87524?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=SUNNYKUNTAL&style=for-the-badge&color=E87524&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=SUNNYKUNTAL\&style=for-the-badge\&color=E87524\&label=PROFILE+VISITORS)"/>
+
+\</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=SUNNYKUNTAL&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+\<div align="center">
+
+## ⚔️ THE DEVELOPER BEHIND THE CODE
+
+**Not just writing code. Building things that matter.**
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="65%" valign="top">
+
+### Hey, I'm Sunny (SANI)!
+
+I'm a Full Stack Developer and MCA student from India, passionate about technology, software engineering and building real-world applications.
+
+I enjoy working on backend architecture, modern web interfaces, application development and software quality.
+
+My journey includes practical experience developing healthcare technology applications and working with production-level software modules.
+
+**My developer mindset:**
+
+- Build with purpose.
+- Solve real problems.
+- Write maintainable code.
+- Learn something every day.
+- Turn ideas into products.
+
+\</td>
+\<td width="35%" align="center" valign="middle">
+
+\<img src="[https://skillicons.dev/icons?i=php,laravel,js,react,mysql,html,css,tailwind,git,github&perline=2](https://skillicons.dev/icons?i=php,laravel,js,react,mysql,html,css,tailwind,git,github\&perline=2)" />
+
+\<br/>\<br/>
+
+**THE CODE WARRIOR**
+
+`LEARN • BUILD • REPEAT`
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<div align="center">
+
+## 🏯 EXPERIENCE / BATTLE HISTORY
+
+*Real-world development experience*
+
+\</div>
+
+### Full Stack Developer Intern
+
+**Cordialkare Technology Pvt. Ltd.**
+
+\<code>HEALTHCARE TECH\</code> \<code>LARAVEL\</code> \<code>SOFTWARE QA\</code>
+
+- Contributed to Hospital Management System (HMS) and ABDM projects.
+- Worked across 25+ production modules.
+- Performed manual testing and API validation.
+- Identified and reported 100+ software bugs.
+- Worked on debugging, functionality improvements and application reliability.
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/25%2B-PRODUCTION_MODULES-111111?style=for-the-badge&labelColor=E87524](https://img.shields.io/badge/25%2B-PRODUCTION_MODULES-111111?style=for-the-badge\&labelColor=E87524)"/>
+\<img src="[https://img.shields.io/badge/100%2B-BUGS_IDENTIFIED-111111?style=for-the-badge&labelColor=E87524](https://img.shields.io/badge/100%2B-BUGS_IDENTIFIED-111111?style=for-the-badge\&labelColor=E87524)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🧠 TECHNICAL ARSENAL
+
+*Every technology is another weapon in the developer's toolkit.*
+
+\</div>
+
+### ⚡ Programming Languages
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=c,cpp,php,python,js&theme=dark](https://skillicons.dev/icons?i=c,cpp,php,python,js\&theme=dark)"/>
+\</p>
+
+### 🎨 Frontend Development
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react&theme=dark](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react\&theme=dark)"/>
+\</p>
+
+### ⚙️ Backend Development
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=php,laravel,nodejs&theme=dark](https://skillicons.dev/icons?i=php,laravel,nodejs\&theme=dark)"/>
+\</p>
+
+### 🗄️ Database & Developer Tools
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=mysql,git,github,npm,apache,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,npm,apache,vscode\&theme=dark)"/>
+\</p>
+
+### Additional Tools
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)"/> \</p>
+
+---
+
+\<div align="center">
+
+## 🚀 PROJECTS / MISSIONS
+
+*Ideas transformed into digital experiences.*
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🟠 BRAVOS
+
+An interactive platform concept for real-time challenges, competitions and leaderboard-based scoring.
+
+**Focus:** Interactive Web Development
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🚄 RailBuddy AI
+
+An AI-powered railway travel companion concept designed to improve passenger journeys.
+
+**Focus:** React + AI
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🏥 Hospital Management System
+
+Healthcare application development involving hospital workflows and production modules.
+
+**Focus:** Laravel + PHP + MySQL
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🔗 ABDM Projects
+
+Healthcare technology applications and digital integration modules.
+
+**Focus:** Laravel + APIs
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<div align="center">
+
+## 📊 GITHUB COMMAND CENTER
+
+*My coding activity, statistics and contribution history.*
+
+\<br/>
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=SUNNYKUNTAL&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent&bg_color=0D0D0D&title_color=FF812B&icon_color=FF812B&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=SUNNYKUNTAL\&show_icons=true\&hide_border=true\&include_all_commits=true\&theme=transparent\&bg_color=0D0D0D\&title_color=FF812B\&icon_color=FF812B\&text_color=FFFFFF)"/>
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://streak-stats.demolab.com?user=SUNNYKUNTAL&theme=dark&hide_border=true&background=0D0D0D&ring=FF812B&fire=FF812B&currStreakLabel=FF812B&sideLabels=FFFFFF&dates=AAAAAA](https://streak-stats.demolab.com?user=SUNNYKUNTAL\&theme=dark\&hide_border=true\&background=0D0D0D\&ring=FF812B\&fire=FF812B\&currStreakLabel=FF812B\&sideLabels=FFFFFF\&dates=AAAAAA)"/>
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNYKUNTAL&layout=compact&hide_border=true&theme=transparent&bg_color=0D0D0D&title_color=FF812B&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=SUNNYKUNTAL\&layout=compact\&hide_border=true\&theme=transparent\&bg_color=0D0D0D\&title_color=FF812B\&text_color=FFFFFF)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🔥 CONTRIBUTION ENERGY
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=SUNNYKUNTAL&bg_color=0D0D0D&color=FF812B&line=FF812B&point=FFFFFF&area=true&area_color=7A310F&hide_border=true&custom_title=THE%20CODING%20JOURNEY](https://github-readme-activity-graph.vercel.app/graph?username=SUNNYKUNTAL\&bg_color=0D0D0D\&color=FF812B\&line=FF812B\&point=FFFFFF\&area=true\&area_color=7A310F\&hide_border=true\&custom_title=THE%20CODING%20JOURNEY)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🏆 ACHIEVEMENT HALL
+
+\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12](https://github-profile-trophy.vercel.app/?username=SUNNYKUNTAL\&theme=darkhub\&no-frame=true\&no-bg=true\&column=4\&margin-w=12)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🎯 CURRENT MISSION
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=FF812B&center=true&vCenter=true&width=650&height=90&repeat=true&lines=MASTERING+BACKEND+ENGINEERING;EXPLORING+SYSTEM+DESIGN;BUILDING+WITH+REACT+%26+LARAVEL;BECOMING+A+BETTER+SOFTWARE+ENGINEER](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2500\&pause=800\&color=FF812B\&center=true\&vCenter=true\&width=650\&height=90\&repeat=true\&lines=MASTERING+BACKEND+ENGINEERING;EXPLORING+SYSTEM+DESIGN;BUILDING+WITH+REACT+%26+LARAVEL;BECOMING+A+BETTER+SOFTWARE+ENGINEER)" />
+
+\<br/>
+
+|     AREA    | CURRENT FOCUS           |
+| :---------: | :---------------------- |
+|   Backend   | Advanced Laravel & APIs |
+|   Frontend  | React & Modern UI       |
+| Engineering | System Design           |
+|   Quality   | Software Testing & QA   |
+|  Innovation | AI-powered applications |
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🤝 CONNECT WITH ME
+
+**Every great project starts with a conversation.**
+
+\<br/>
+
+\<a href="[https://linkedin.com/in/sunny-kuntal](https://linkedin.com/in/sunny-kuntal)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-E87524?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111](https://img.shields.io/badge/LINKEDIN-CONNECT-E87524?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=111111)"/>
+\</a>
+
+\<a href="mailto\:sunnyphauzdar6\@gmail.com">
+\<img src="[https://img.shields.io/badge/GMAIL-CONTACT-E87524?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111](https://img.shields.io/badge/GMAIL-CONTACT-E87524?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=111111)"/>
+\</a>
+
+\<a href="[https://github.com/SUNNYKUNTAL](https://github.com/SUNNYKUNTAL)">
+\<img src="[https://img.shields.io/badge/GITHUB-FOLLOW-E87524?style=for-the-badge&logo=github&logoColor=white&labelColor=111111](https://img.shields.io/badge/GITHUB-FOLLOW-E87524?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=111111)"/>
+\</a>
+
+\<br/>\<br/>
+
+### ⚔️ CODE. CREATE. CONQUER.
+
+**The journey never ends. The next commit is always better.**
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=180&color=0:050505,40:421B0C,75\:E87524,100\:FF9B45&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=180\&color=0:050505,40:421B0C,75\:E87524,100\:FF9B45\&section=footer\&animation=twinkling)"/>
+
+\</div>
+
+\<!-- END OF SUNNY CYBER SAMURAI README -->
